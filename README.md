@@ -26,7 +26,7 @@ A curated list of awesome tools, libraries, and resources for programming and wo
     - [🤖 ROS](#-ros)
     - [🧰 Multi-Function Tools](#-multi-function-tools)
   - [PickMaster](#pickmaster)
-    - [🥡 PickMaster](#-pickmaster-1)
+    - [🥡 PickMaster](#-pickmaster)
   - [Utilities](#utilities)
     - [💾 Backup Tools](#-backup-tools)
     - [🔀 SYSPAR Utilities](#-syspar-utilities)
@@ -101,6 +101,7 @@ A curated list of awesome tools, libraries, and resources for programming and wo
 - [ros-industrial/abb_libegm](https://github.com/ros-industrial/abb_libegm) - A C++ library for interfacing with ABB robot controllers supporting Externally Guided Motion (EGM).
 
 ### 🧰 Multi-Function Tools
+- [albsve2/lerobot-abb](https://github.com/albsve2/lerobot-abb) - Adds ABB GoFa cobot support to [Hugging Face LeRobot](https://github.com/huggingface/lerobot), enabling dataset recording, policy training, and real-robot execution over EGM and Robot Web Services without ROS.
 - [eliasbitsch/abb-robotstudio-mcp](https://github.com/eliasbitsch/abb-robotstudio-mcp) - MCP server for ABB RobotStudio and ABB controllers via SDK and Robot Web Services tools.
 - [robotics/open_abb](https://github.com/robotics/open_abb) - RAPID, Python, and C++ libraries for communicating with ABB robots directly or via ROS.
 
@@ -125,7 +126,7 @@ A curated list of awesome tools, libraries, and resources for programming and wo
 ## Editor Support
 
 ### 📝 VSCode Extensions
-- [Official ABB Extension](https://marketplace.visualstudio.com/items?itemName=abb-robotics-ecosystem.abb-robotics) - Official extension for ABB Robotics development, providing syntax highlighting, code autocompletion.
+- [Official ABB Extension](https://marketplace.visualstudio.com/items?itemName=abb-robotics-ecosystem.abb-robotics) - Official ABB Robotics extension for RAPID and ecosystem tooling, with syntax highlighting, snippets, hover documentation, formatting, navigation, and one-command setup of the RobotStudio MCP server.
 - [ichbinmeraj/abb-rws-vscode](https://github.com/ichbinmeraj/abb-rws-vscode) - VS Code extension that connects to a live IRC5 or OmniCore controller. RAPID language server with hover docs from the official reference manual, live variable values and program-pointer position shown inline in the editor, push/pull/diff of modules for a git-based workflow, plus I/O, event log, CFG, and backup/restore. MIT.
 
 ## Contributing
